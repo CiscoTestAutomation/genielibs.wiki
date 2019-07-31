@@ -1,9 +1,3 @@
-Welcome to the pyATS Genie Library Wiki
-
-***
-
-# [July 30, 2019] GitHub Migration
-
 On July 30, 2019, we've made some changes to the master/dev branch of this
 repository.
 
