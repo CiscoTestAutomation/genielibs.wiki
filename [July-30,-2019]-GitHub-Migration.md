@@ -16,16 +16,23 @@ of commits from our developers.
 From here onwards, we will continue updating this repo to be identical/inline both 
 content and commit ID wise with the internal Cisco development repository, for _100% transparency._
 
+***
+
 ### Potential Impact
-*If you currently have a fork of this repository*
-Save your code changes, delete your fork, and re-fork. Re-apply your changes on top of the new branches.
-_DO NOT_ try to merge `legacy-master` into `master`. The branch histories are un-related.
 
-*If you had PRs against this repository in the past*
-Your code changes should've been merged in already.
+**If you currently have a fork of this repository**
 
-*Having issues?*
-Contact pyats-support-ext@cisco.com, and our team of engineers will help you sort it out.
+* Save your code changes, delete your fork, and re-fork. 
+* Re-apply your changes on top of the new branches.
+* _DO NOT_ try to merge `legacy-master` into `master`. The branch histories are un-related.
+
+**If you had PRs against this repository in the past**
+
+* Your code changes should've been merged in already.
+
+**Having issues?**
+
+* Contact pyats-support-ext@cisco.com, and our team of engineers will help you sort it out.
 
 
 
